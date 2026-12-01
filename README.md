@@ -17,7 +17,7 @@
 
 ## Check thissss out
 
-- Currently building **VEYA** — a fashion e-commerce platform, live at **[veyacloset.com](https://veyacloset.com)**
+- Built **VEYA** a fashion e-commerce platform, live at **[veyacloset.com](https://veyacloset.com)**
 - Specializing in **AI development, Generative AI and prompt engineering**
 - Building projects that combine **AI research with practical, production-oriented software**
 - Worked with **QLoRA, PEFT, Hugging Face Transformers, embeddings and Hybrid RAG** for resource-efficient AI systems
